@@ -1,5 +1,6 @@
-# Track the two C projects and this file. Ignore everything else at the archive root.
+# Track the project guides and source. Keep the local dataset out of Git.
 /*
 !/.gitignore
-!/traffic-analytics-db/
-!/vector-search-db/
+!/README.md
+!/crossline/
+!/nearvec/

@@ -1,6 +1,6 @@
-# Vector search database in C
+# NearVec — Vector Search Database in C
 
-**Project 2 of 2 · Start after the [traffic analytics database](../traffic-analytics-db/README.md).** Build a database that accepts a vector of numbers and returns the IDs of the closest stored vectors. A future client could send a set of audio features and ask for the ten most similar clips. Your first client will ask for the two nearest points on a line.
+**Project 2 of 2 · Start after [Crossline](../crossline/README.md).** Build a database that accepts a vector of numbers and returns the IDs of the closest stored vectors. A future client could send a set of audio features and ask for the ten most similar clips. Your first client will ask for the two nearest points on a line.
 
 ## First build · `vector-search`
 

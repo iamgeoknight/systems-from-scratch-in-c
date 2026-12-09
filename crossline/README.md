@@ -1,4 +1,4 @@
-# Traffic analytics database in C
+# Crossline — Traffic Analytics Database in C
 
 **Start here · Project 1 of 2.** Build a system that answers “How many cars crossed this camera’s counting line from left to right between 09:00 and 09:15?” Begin with six observations you can check by eye. Each later stage supplies part of the same answer, from tracking a vehicle in a frame to returning a count for cameras selected on a PieGIS map.
 
@@ -62,4 +62,4 @@ For a deeper mathematics exercise, predict the next position from the last two o
 
 Keep the counter independent of CSV parsing, networking, and the detector so you can replay the same observations through it at every stage. Keep the simple tracker and full scan as references when you add faster or learned implementations.
 
-Continue with [Project 2, the vector search database](../vector-search-db/README.md).
+Continue with [NearVec — Vector Search Database in C](../nearvec/README.md).
